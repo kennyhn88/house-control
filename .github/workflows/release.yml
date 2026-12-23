@@ -67,7 +67,7 @@ jobs:
         run: npm ci --prefix web --no-audit --no-fund
 
       - name: Build the app and the disk image
-        run: UNSIGNED=1 ./scripts/release-mac.sh
+        run: chmod +x scripts/*.sh scripts/*.swift && UNSIGNED=1 ./scripts/release-mac.sh
 
       - name: Attest build provenance
         if: github.event.repository.visibility == 'public'

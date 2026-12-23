@@ -39,7 +39,7 @@ if [ -n "${CODESIGN_IDENTITY:-}" ]; then
   TEAM="$(security find-certificate -c "${NAME:-$CODESIGN_IDENTITY}" -p 2>/dev/null | openssl x509 -noout -subject 2>/dev/null \
     | sed -n 's/.*OU *= *\([A-Z0-9]\{10\}\).*/\1/p')" || true
 fi
-GROUP="${TEAM:+$TEAM.}io.github.0xprobabillity.HouseControl"
+GROUP="${TEAM:+$TEAM.}io.github.kenny.HouseControl"
 
 if [ -z "${SKIP_WIDGETS:-}" ]; then
   echo "▸ Building widgets"
@@ -80,7 +80,7 @@ cat > "$APP/Contents/Info.plist" <<PLIST
   <key>CFBundleDevelopmentRegion</key><string>en</string>
   <key>CFBundleName</key><string>House Control</string>
   <key>CFBundleDisplayName</key><string>House Control</string>
-  <key>CFBundleIdentifier</key><string>io.github.0xprobabillity.HouseControl</string>
+  <key>CFBundleIdentifier</key><string>io.github.kenny.HouseControl</string>
   <key>CFBundleExecutable</key><string>HouseControl</string>
   <key>CFBundleIconFile</key><string>AppIcon</string>
   <key>CFBundlePackageType</key><string>APPL</string>
@@ -95,7 +95,7 @@ cat > "$APP/Contents/Info.plist" <<PLIST
   <key>NSHighResolutionCapable</key><true/>
   <key>HouseAppGroup</key><string>$GROUP</string>
   <key>CFBundleURLTypes</key><array><dict>
-    <key>CFBundleURLName</key><string>io.github.0xprobabillity.HouseControl.open</string>
+    <key>CFBundleURLName</key><string>io.github.kenny.HouseControl.open</string>
     <key>CFBundleURLSchemes</key><array><string>housecontrol</string></array>
   </dict></array>
 </dict>

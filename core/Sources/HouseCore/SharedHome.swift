@@ -14,8 +14,8 @@ public final class SharedHome: @unchecked Sendable {
     /// signing team on the Mac, so it is set at build time).
     public static let groupKey = "HouseAppGroup"
     /// Posted by a widget after it queued an action, and by the app after it wrote a new snapshot.
-    public static let actionsPosted = "io.github.0xprobabillity.HouseControl.widget-action"
-    public static let snapshotWritten = "io.github.0xprobabillity.HouseControl.snapshot"
+    public static let actionsPosted = "io.github.kenny.HouseControl.widget-action"
+    public static let snapshotWritten = "io.github.kenny.HouseControl.snapshot"
 
     public struct Queued: Codable, Equatable, Sendable {
         public var id: UUID

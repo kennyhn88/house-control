@@ -64,7 +64,7 @@ struct QuickAction: Identifiable, Hashable {
 final class QuickActions {
     /// iOS shows four of an app's own items.
     static let limit = 4
-    static let itemType = "io.github.0xprobabillity.HouseControl.quick"
+    static let itemType = "io.github.kenny.HouseControl.quick"
 
     private(set) var available: [QuickAction] = []
     /// The ids on the icon, in order.

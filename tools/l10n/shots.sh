@@ -13,7 +13,7 @@
 # Taken from GlassDash.
 set -e
 U=$1; OUT=$2; NAME=$3; SCREEN=${4:-home}
-APP=${BUNDLE_ID:-io.github.0xprobabillity.HouseControl}
+APP=${BUNDLE_ID:-io.github.kenny.HouseControl}
 mkdir -p "$OUT"
 DATA=$(mktemp -d)
 typeset -A LOCALE=(en en_GB ja ja_JP fr fr_FR es es_ES de de_DE it it_IT el el_GR tr tr_TR zh-Hant zh_TW ru ru_RU)

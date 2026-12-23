@@ -60,6 +60,12 @@
             "value" : "House Control bu ağda Home Assistant’ınızı, Hue Bridge’inizi ve Homebridge’inizi bulur; eşlediğiniz iPhone’ların da kat planınızı almak için bu Mac’i bulmasını sağlar."
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "House Control 会在此网络上寻找你的 Home Assistant、Hue Bridge 和 Homebridge，并让已配对的 iPhone 找到这台 Mac 以接收你的平面图。"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",

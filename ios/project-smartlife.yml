@@ -25,8 +25,8 @@ targets:
         # ROOM_SCAN: scanning the home with LiDAR (Sources/Scan), in beta on TestFlight only
         # until it moves to project.yml.
         SWIFT_ACTIVE_COMPILATION_CONDITIONS: $(inherited) SMART_LIFE ROOM_SCAN
-        PRODUCT_BUNDLE_IDENTIFIER: io.github.0xprobabillity.HouseControl
-        HOUSE_APP_GROUP: group.io.github.0xprobabillity.HouseControl
+        PRODUCT_BUNDLE_IDENTIFIER: io.github.kenny.HouseControl
+        HOUSE_APP_GROUP: group.io.github.kenny.HouseControl
   HouseWidgets:
     dependencies:
       - package: HouseCore
@@ -34,5 +34,5 @@ targets:
     settings:
       base:
         SWIFT_ACTIVE_COMPILATION_CONDITIONS: $(inherited) SMART_LIFE
-        PRODUCT_BUNDLE_IDENTIFIER: io.github.0xprobabillity.HouseControl.Widgets
-        HOUSE_APP_GROUP: group.io.github.0xprobabillity.HouseControl
+        PRODUCT_BUNDLE_IDENTIFIER: io.github.kenny.HouseControl.Widgets
+        HOUSE_APP_GROUP: group.io.github.kenny.HouseControl

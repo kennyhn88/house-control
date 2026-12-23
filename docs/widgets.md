@@ -80,12 +80,12 @@ widget tap ─▶ AppIntent ─▶ HomeSnapshot.apply ─▶ home.json (at once)
 
 ## Signing and the App Group
 
-- iPhone: `group.io.github.0xprobabillity.HouseControl` plus the Keychain group
-  `$(AppIdentifierPrefix)io.github.0xprobabillity.HouseControl`. Automatic signing registers both for your team.
-- Mac: `<TEAM>.io.github.0xprobabillity.HouseControl`, prefixed with the signing team so it needs no provisioning
+- iPhone: `group.io.github.kenny.HouseControl` plus the Keychain group
+  `$(AppIdentifierPrefix)io.github.kenny.HouseControl`. Automatic signing registers both for your team.
+- Mac: `<TEAM>.io.github.kenny.HouseControl`, prefixed with the signing team so it needs no provisioning
   profile; `build-app.sh` reads the team from the certificate. The widget extension is sandboxed (WidgetKit requires
   it), the app is not.
 - An ad-hoc signed build (the release disk image) has no team: the group is then the bare
-  `io.github.0xprobabillity.HouseControl`. The app can write it; whether macOS lets an ad-hoc, sandboxed widget
+  `io.github.kenny.HouseControl`. The app can write it; whether macOS lets an ad-hoc, sandboxed widget
   extension read it has not been tried yet. If the widgets show the demo apartment there, build the app with your own
   (free) Apple Development certificate.

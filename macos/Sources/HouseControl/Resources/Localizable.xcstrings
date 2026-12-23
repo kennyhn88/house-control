@@ -54,6 +54,12 @@
             "value" : "%@ bağlı"
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ 已连接"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -112,6 +118,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "GitHub’da %@"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ 的 GitHub"
           }
         },
         "zh-Hant" : {
@@ -174,6 +186,12 @@
             "value" : "X’te %@"
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ 的 X"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -233,6 +251,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%2$@ üzerinden %1$@"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@，来自%2$@"
           }
         },
         "zh-Hant" : {
@@ -416,6 +440,18 @@
             }
           }
         },
+        "zh-Hans" : {
+          "variations" : {
+            "plural" : {
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld 个设备"
+                }
+              }
+            }
+          }
+        },
         "zh-Hant" : {
           "variations" : {
             "plural" : {
@@ -517,6 +553,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%lld TV eşlendi"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已配对 %lld 台"
           }
         },
         "zh-Hant" : {
@@ -700,6 +742,18 @@
             }
           }
         },
+        "zh-Hans" : {
+          "variations" : {
+            "plural" : {
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld 个房间"
+                }
+              }
+            }
+          }
+        },
         "zh-Hant" : {
           "variations" : {
             "plural" : {
@@ -766,6 +820,12 @@
             "value" : "Başka bir Mac’ten ya da yedekten bir plan dosyası"
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "来自另一台 Mac 或备份的平面图文件"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -824,6 +884,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Claude veya ChatGPT gibi bir YZ asistanının, seçtiğiniz sınırlar içinde evinizi görmesini ve kontrol etmesini sağlayan özel bir bağlantı. Durdurduğunuzda ya da House Control’den çıktığınızda sona erer."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "一个私人链接，让 Claude 或 ChatGPT 等 AI 助理在你设置的范围内查看并操控你的家。停止它或结束 House Control 时即失效。"
           }
         },
         "zh-Hant" : {
@@ -886,6 +952,12 @@
             "value" : "YZ Erişimi"
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI 访问"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -946,6 +1018,12 @@
             "value" : "YZ Erişimi — etkin"
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI 访问 — 使用中"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1004,6 +1082,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "YZ Erişimi…"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI 访问…"
           }
         },
         "zh-Hant" : {
@@ -1067,6 +1151,12 @@
             "value" : "Hakkında"
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "关于"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1125,6 +1215,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "House Control Hakkında"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "关于 House Control"
           }
         },
         "zh-Hant" : {
@@ -1187,6 +1283,12 @@
             "value" : "Sistem Ayarları → Gizlilik ve Güvenlik’te House Control için Yerel Ağ erişimine izin verin"
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "请在「系统设置」→「隐私权与安全性」中允许 House Control 取用局域网路"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1245,6 +1347,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Geri getir"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "恢复"
           }
         },
         "zh-Hant" : {
@@ -1307,6 +1415,12 @@
             "value" : "%@ geri getirilsin mi?"
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "要恢复 %@ 吗？"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1365,6 +1479,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Vazgeç"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "取消"
           }
         },
         "zh-Hant" : {
@@ -1427,6 +1547,12 @@
             "value" : "Kat planı seçin"
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "选择平面图"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1485,6 +1611,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Paneli açmak için menü çubuğundaki eve tıklayın."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "按一下菜单列中的房子图标即可打开面板。"
           }
         },
         "zh-Hant" : {
@@ -1548,6 +1680,12 @@
             "value" : "Kapat"
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "关闭"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1606,6 +1744,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Cloudflare’e ulaşılamadı. İnternet bağlantısını kontrol edin."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无法连接到 Cloudflare。请检查互联网连接。"
           }
         },
         "zh-Hant" : {
@@ -1668,6 +1812,12 @@
             "value" : "Cloudflare şu anda yeni hızlı tünelleri sınırlıyor. Bir dakika sonra yeniden deneyin."
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cloudflare 目前正在限制新的快速信道。请稍候一分钟再试一次。"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1726,6 +1876,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Cloudflare’in bağlayıcısı (cloudflared) yüklü değil."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未安装 Cloudflare 的连接器（cloudflared）。"
           }
         },
         "zh-Hant" : {
@@ -1788,6 +1944,12 @@
             "value" : "Eşlenen bir iPhone’dan gelir"
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "来自已配对的 iPhone"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1846,6 +2008,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Bağlı"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已连接"
           }
         },
         "zh-Hant" : {
@@ -1909,6 +2077,12 @@
             "value" : "Bağlı: %@"
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已连接：%@"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1968,6 +2142,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Bağlantılar"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "连接"
           }
         },
         "zh-Hant" : {
@@ -2030,6 +2210,12 @@
             "value" : "Bağlantılar düzenleyicide kurulur; her lambayı, klimayı ve robot süpürgeyi gerçek cihazına da orada bağlarsınız. Home Assistant, Hue, Homebridge ve Roborock eşlenen telefonla paylaşılır."
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "连接在编辑器中设置，你也可以在那里将每盏灯、每台空调和扫地机器人链接到真实设备。Home Assistant、Hue、Homebridge 和 Roborock 会与已配对的手机共享。"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2088,6 +2274,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Bağlan…"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "连接…"
           }
         },
         "zh-Hant" : {
@@ -2150,6 +2342,12 @@
             "value" : "Kopyala"
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "拷贝"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2208,6 +2406,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Eşleme Bağlantısını Kopyala"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "拷贝配对链接"
           }
         },
         "zh-Hant" : {
@@ -2270,6 +2474,12 @@
             "value" : "House Control, giriş öğelerine eklenemedi"
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无法将 House Control 加入登录项目"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2328,6 +2538,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Bu ev geri getirilemedi"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无法恢复此家庭"
           }
         },
         "zh-Hant" : {
@@ -2390,6 +2606,12 @@
             "value" : "Bu kat planı yüklenemedi"
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无法加载此平面图"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2448,6 +2670,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "House Control, giriş öğelerinden kaldırılamadı"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无法从登录项目中移除 House Control"
           }
         },
         "zh-Hant" : {
@@ -2510,6 +2738,12 @@
             "value" : "cloudflared başlatılamadı: %@"
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无法启动 cloudflared：%@"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2568,6 +2802,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Kes"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "剪切"
           }
         },
         "zh-Hant" : {
@@ -2630,6 +2870,12 @@
             "value" : "Demo · Daire"
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "示范 · 公寓"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2688,6 +2934,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Demo · İki katlı ev"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "示范 · 两层楼的房子"
           }
         },
         "zh-Hant" : {
@@ -2750,6 +3002,12 @@
             "value" : "Demo · Stüdyo daire"
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "示范 · 套房"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2808,6 +3066,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Geliştirme sürümü"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "开发版本"
           }
         },
         "zh-Hant" : {
@@ -2871,6 +3135,12 @@
             "value" : "Kaydetme"
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "不保存"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2931,6 +3201,12 @@
             "value" : "Evinizi düzenleyicide çizin ya da bir plan dosyası yükleyin. Demolar simülasyondur: gerçek hiçbir şey açılıp kapanmaz."
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在编辑器中绘制你自己的家，或加载平面图文件。示范内容都是仿真的：不会切换任何真实设备。"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2989,6 +3265,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Önceki Evler"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "先前的家庭"
           }
         },
         "zh-Hant" : {
@@ -3052,6 +3334,12 @@
             "value" : "Düzen"
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "编辑"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3110,6 +3398,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Evi düzenle…"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "编辑家庭…"
           }
         },
         "zh-Hant" : {
@@ -3172,6 +3466,12 @@
             "value" : "Şimdiye kadar eşlenen tüm telefonlar yeni kodu tarayana kadar eşzamanlamayı durdurur."
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "目前已配对的所有手机都会停止同步，直到扫描新的代码。"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3230,6 +3530,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Kat Planı"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "平面图"
           }
         },
         "zh-Hant" : {
@@ -3293,6 +3599,12 @@
             "value" : "Genel"
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "一般"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3351,6 +3663,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Kullanım"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使用方式"
           }
         },
         "zh-Hant" : {
@@ -3414,6 +3732,12 @@
             "value" : "GitHub %lld yanıtını verdi."
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GitHub 回应 %lld。"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3475,6 +3799,12 @@
             "value" : "Ev"
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "家庭"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3533,6 +3863,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "House Control, Mac’inizle birlikte açılır ve menü çubuğunda bekler."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "House Control 会随 Mac 启动，并在菜单列中待命。"
           }
         },
         "zh-Hant" : {
@@ -3596,6 +3932,12 @@
             "value" : "House Control — Evi Düzenle"
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "House Control — 编辑家庭"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3654,6 +3996,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Bu Mac’in ve eşlenen telefonların evi olur. Şu anki ev, Önceki Evler’de saklanır."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "它会成为这台 Mac 和已配对手机上的家庭。目前的家庭会保留在「先前的家庭」中。"
           }
         },
         "zh-Hant" : {
@@ -3716,6 +4064,12 @@
             "value" : "Disk görüntüsünden ya da indirilen dosyanın yeniden başlatınca silinen geçici bir kopyasından çalışıyor. House Control’ü Uygulamalar klasörüne sürükleyin, oradan açın ve ardından Girişte aç’ı etkinleştirin."
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "它目前从磁盘映像档或下载项目的暂存拷贝运行，重新开机后就会消失。请将 House Control 拖到「应用程序」文件夹，从那里打开，然后打开「登录时打开」。"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3774,6 +4128,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Açık lambalar, klima ve sahneler menü çubuğunun ortasında bir bakışta. Açmak için tıklayın."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在菜单列中央一眼看到亮着的灯、空调和场景。按一下即可展开。"
           }
         },
         "zh-Hant" : {
@@ -3836,6 +4196,12 @@
             "value" : "Etkin: bir asistan evinizi yönetebilir"
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使用中：助理可以操控你的家"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3894,6 +4260,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Kat planı yükle…"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "加载平面图…"
           }
         },
         "zh-Hant" : {
@@ -3956,6 +4328,12 @@
             "value" : "Yönet…"
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "管理…"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4014,6 +4392,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Küçült"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "缩到最小"
           }
         },
         "zh-Hant" : {
@@ -4076,6 +4460,12 @@
             "value" : "Önce House Control’ü Uygulamalar’a taşıyın"
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "请先将 House Control 移到「应用程序」"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4134,6 +4524,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Evim"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "我的家"
           }
         },
         "zh-Hant" : {
@@ -4196,6 +4592,12 @@
             "value" : "Şu anda bağlı telefon yok"
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "目前没有已连接的手机"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4254,6 +4656,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Bağlı değil"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未连接"
           }
         },
         "zh-Hant" : {
@@ -4316,6 +4724,12 @@
             "value" : "Eşlenmedi"
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未配对"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4374,6 +4788,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Giriş yapılmadı"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未登录"
           }
         },
         "zh-Hant" : {
@@ -4437,6 +4857,12 @@
             "value" : "Kapalı"
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "关闭"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4495,6 +4921,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Telefonda (Android veya iPhone) Ayarlar → Mac veya PC ile eşle’yi açın (eski sürümlerde Pair with Mac). İki cihaz da aynı Wi-Fi’da olmalı. Kat planınız, cihaz eşleştirmeleri ve bağlantılarınız, hangisinde düzenlerseniz düzenleyin ikisinde de aynı kalır; bu koddaki anahtarla şifrelenerek doğrudan aralarında aktarılır."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在手机上（Android 或 iPhone）打开「设置」→「与 Mac 或 PC 配对」（旧版本为「Pair with Mac」）。两台设备必须连接同一个 Wi-Fi。无论在哪一台编辑，平面图、设备链接和连接都会在两台上保持一致；它们直接在两台之间发送，并以此代码中的密钥加密。"
           }
         },
         "zh-Hant" : {
@@ -4557,6 +4989,12 @@
             "value" : "YZ Erişimi’ni aç…"
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "打开 AI 访问…"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4615,6 +5053,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Giriş Öğeleri’ni aç…"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "打开登录项目…"
           }
         },
         "zh-Hant" : {
@@ -4677,6 +5121,12 @@
             "value" : "Girişte aç"
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "登录时打开"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4735,6 +5185,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Girişte aç — Ayarlar’da izin verin…"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "登录时打开 — 请在「设置」中允许…"
           }
         },
         "zh-Hant" : {
@@ -4798,6 +5254,12 @@
             "value" : "Telefon Eşle"
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "配对手机"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4856,6 +5318,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Telefon Eşle…"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "配对手机…"
           }
         },
         "zh-Hant" : {
@@ -4918,6 +5386,12 @@
             "value" : "Eşlenen telefon bu kat planını ve bağlantılarını alır ve hangisinde düzenlerseniz düzenleyin bunları Mac ile eşzamanlı tutar. Telefon, uygulaması açık olduğu sürece bağlı kalır."
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "配对后，手机会取得此平面图及其连接，无论你在哪一台编辑，都会与 Mac 保持同步。只要手机上的 App 开着，就会保持连接。"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4976,6 +5450,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Yapıştır"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "粘贴"
           }
         },
         "zh-Hant" : {
@@ -5039,6 +5519,12 @@
             "value" : "Telefon"
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "手机"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5097,6 +5583,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Gizlilik Politikası"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "隐私权政策"
           }
         },
         "zh-Hant" : {
@@ -5159,6 +5651,12 @@
             "value" : "House Control’dan Çık"
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "结束 House Control"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5219,6 +5717,12 @@
             "value" : "Yeniden bağlan…"
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "重新连接…"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5277,6 +5781,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Yinele"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "重做"
           }
         },
         "zh-Hant" : {
@@ -5340,6 +5850,12 @@
             "value" : "Yeniden Yükle"
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "重新加载"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5398,6 +5914,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%@ istedi"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "由 %@ 要求"
           }
         },
         "zh-Hant" : {
@@ -5461,6 +5983,12 @@
             "value" : "Sıfırla"
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "重置"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5519,6 +6047,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Eşlemeyi Sıfırla…"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "重置配对…"
           }
         },
         "zh-Hant" : {
@@ -5581,6 +6115,12 @@
             "value" : "Eşleme sıfırlansın mı?"
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "要重置配对吗？"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5639,6 +6179,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Cihaz Günlüğünü Göster"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "显示设备记录"
           }
         },
         "zh-Hant" : {
@@ -5701,6 +6247,12 @@
             "value" : "Plan dosyasını göster"
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "显示平面图文件"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5759,6 +6311,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Menü için sağ tıklayın: düzenleyici, telefon eşleme, YZ Erişimi."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "按右键打开菜单：编辑器、手机配对、AI 访问。"
           }
         },
         "zh-Hant" : {
@@ -5821,6 +6379,12 @@
             "value" : "Odalar, lambalar, klimalar, mobilya ve sahneler"
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "房间、灯、空调、家具和场景"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5879,6 +6443,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Kaydet"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保存"
           }
         },
         "zh-Hant" : {
@@ -5941,6 +6511,12 @@
             "value" : "Bu evdeki değişiklikler kaydedilsin mi?"
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "要保存此家庭的变更吗？"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5999,6 +6575,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Telefonunuzdaki House Control ile tarayın"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用手机上的 House Control 扫描"
           }
         },
         "zh-Hant" : {
@@ -6061,6 +6643,12 @@
             "value" : "%@ cihazındaki Smart Life uygulamasıyla tarayın"
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用 %@ 上的 Smart Life App 扫描"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6119,6 +6707,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Tümünü Seç"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "全选"
           }
         },
         "zh-Hant" : {
@@ -6182,6 +6776,12 @@
             "value" : "Ayarlar…"
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "设置…"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6243,6 +6843,12 @@
             "value" : "Adayı Göster"
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "显示「岛」"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6301,6 +6907,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Finder’da Göster"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在 Finder 中显示"
           }
         },
         "zh-Hant" : {
@@ -6364,6 +6976,12 @@
             "value" : "Adayı göster"
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "显示「岛」"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6422,6 +7040,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Android telefon veya iPhone’daki House Control ile taranacak kodu gösterir"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "显示要用 Android 手机或 iPhone 上的 House Control 扫描的代码"
           }
         },
         "zh-Hant" : {
@@ -6484,6 +7108,12 @@
             "value" : "Yeniden oturum açın"
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "重新登录"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6542,6 +7172,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Oturumun süresi doldu: QR kodu yeniden tarayın"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "登录已过期：请再次扫描 QR 码"
           }
         },
         "zh-Hant" : {
@@ -6604,6 +7240,12 @@
             "value" : "Giriş yapıldı"
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已登录"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6662,6 +7304,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Smart Life oturumunun süresi doldu — Yeniden Bağla…"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Smart Life 登录已过期 — 重新连接…"
           }
         },
         "zh-Hant" : {
@@ -6724,6 +7372,12 @@
             "value" : "%@ için Smart Life Girişi"
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ 的 Smart Life 登录"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6782,6 +7436,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Kaynak kodu"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "原代码"
           }
         },
         "zh-Hant" : {
@@ -6844,6 +7504,12 @@
             "value" : "Durdur"
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "停止"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6902,6 +7568,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "YZ Erişimi’ni durdur"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "停止 AI 访问"
           }
         },
         "zh-Hant" : {
@@ -6964,6 +7636,12 @@
             "value" : "Destek"
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "支持"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7022,6 +7700,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Telefonda Smart Life’a geçin, Ana Sayfa sekmesindeki tarayıcıya dokunun ve girişi onaylayın. Sonra House Control’e dönün: telefon giriş yaptığında bu pencere kapanır."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在手机上切换到 Smart Life，点一下「首页」标签页上的扫描仪并确认登录。然后回到 House Control：手机登录后，此窗口就会关闭。"
           }
         },
         "zh-Hant" : {
@@ -7084,6 +7768,12 @@
             "value" : "Televizyonlar"
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "电视"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7142,6 +7832,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "İndirilen dosya açılamadı."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无法解压缩下载的文件。"
           }
         },
         "zh-Hant" : {
@@ -7204,6 +7900,12 @@
             "value" : "İndirilen dosya Cloudflare tarafından imzalanmamış, bu yüzden saklanmadı."
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "下载的文件没有 Cloudflare 的签署，因此未保留。"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7262,6 +7964,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Bağlantı ve bir asistanın neler yapabileceği"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "链接以及助理可以做的事"
           }
         },
         "zh-Hant" : {
@@ -7324,6 +8032,12 @@
             "value" : "Yerel sunucu başlatılamadı: %@"
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无法启动本机服务器：%@"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7382,6 +8096,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "JSON biçimindeki plan, Finder’da"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在 Finder 中显示 JSON 格式的平面图"
           }
         },
         "zh-Hant" : {
@@ -7444,6 +8164,12 @@
             "value" : "Tünel durdu."
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "信道已停止。"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7502,6 +8228,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Tünel durdu: %@"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "信道已停止：%@"
           }
         },
         "zh-Hant" : {
@@ -7564,6 +8296,12 @@
             "value" : "Geri Al"
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "还原"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7622,6 +8360,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Sürüm %@"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "版本 %@"
           }
         },
         "zh-Hant" : {
@@ -7684,6 +8428,12 @@
             "value" : "Telefon bekleniyor…"
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "正在等待手机…"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7742,6 +8492,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Sistem Ayarları → Genel → Giriş Öğeleri’nde onayınız bekleniyor."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "正在等待你在「系统设置」→「一般」→「登录项目」中允许。"
           }
         },
         "zh-Hant" : {
@@ -7804,6 +8560,12 @@
             "value" : "Web sitesi"
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "网站"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7862,6 +8624,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Cihazlarınıza gönderilenler, hata bildirimi için"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "发送到你设备的内容，供错误回报使用"
           }
         },
         "zh-Hant" : {
@@ -7925,6 +8693,12 @@
             "value" : "Pencere"
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "窗口"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7983,6 +8757,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Bunu Sistem Ayarları → Genel → Giriş Öğeleri’nden değiştirebilirsiniz."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "你可以在「系统设置」→「一般」→「登录项目」中更改。"
           }
         },
         "zh-Hant" : {
@@ -8045,6 +8825,12 @@
             "value" : "Plandaki değişiklikleriniz henüz kaydedilmedi. Kaydetmezseniz kaybolur."
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "你对平面图的编辑尚未保存。如果不保存，这些变更将会遗失。"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8103,6 +8889,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Eviniz, menü çubuğunda canlı bir 3B model olarak."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "你的家化为菜单列中的即时 3D 模型。"
           }
         },
         "zh-Hant" : {
@@ -8166,6 +8958,12 @@
             "value" : "iPhone’unuz"
           }
         },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "你的 iPhone"
+          }
+        },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8224,6 +9022,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "⌘, bu ayarları herhangi bir House Control penceresinden açar."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在任何 House Control 窗口中按 ⌘, 即可打开这些设置。"
           }
         },
         "zh-Hant" : {

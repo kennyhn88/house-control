@@ -2,7 +2,7 @@
 # (the Mac app itself is a Swift package; the iPhone's extension is in ../ios/project.yml).
 name: HouseWidgetsMac
 options:
-  bundleIdPrefix: io.github.0xprobabillity
+  bundleIdPrefix: io.github.kenny
   deploymentTarget:
     macOS: "14.0"
   createIntermediateGroups: true
@@ -40,7 +40,7 @@ targets:
         com.apple.security.application-groups: [$(HOUSE_APP_GROUP)]
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: io.github.0xprobabillity.HouseControl.Widgets
+        PRODUCT_BUNDLE_IDENTIFIER: io.github.kenny.HouseControl.Widgets
         PRODUCT_NAME: HouseWidgets
         SWIFT_VERSION: "5.0"
         GENERATE_INFOPLIST_FILE: NO

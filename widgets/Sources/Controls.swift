@@ -89,7 +89,7 @@ struct SceneControlConfiguration: ControlConfigurationIntent {
 
 @available(iOS 18.0, macOS 26.0, *)
 struct LightControl: ControlWidget {
-    static let kind = "io.github.0xprobabillity.HouseControl.light-control"
+    static let kind = "io.github.kenny.HouseControl.light-control"
 
     struct Value {
         var light: LightEntity?
@@ -125,7 +125,7 @@ struct LightControl: ControlWidget {
 
 @available(iOS 18.0, macOS 26.0, *)
 struct AllLightsControl: ControlWidget {
-    static let kind = "io.github.0xprobabillity.HouseControl.all-lights-control"
+    static let kind = "io.github.kenny.HouseControl.all-lights-control"
 
     struct Provider: ControlValueProvider {
         var previewValue: Bool { true }
@@ -146,7 +146,7 @@ struct AllLightsControl: ControlWidget {
 
 @available(iOS 18.0, macOS 26.0, *)
 struct ClimateControl: ControlWidget {
-    static let kind = "io.github.0xprobabillity.HouseControl.climate-control"
+    static let kind = "io.github.kenny.HouseControl.climate-control"
 
     struct Value {
         var ac: ACEntity?
@@ -183,7 +183,7 @@ struct ClimateControl: ControlWidget {
 
 @available(iOS 18.0, macOS 26.0, *)
 struct SceneControl: ControlWidget {
-    static let kind = "io.github.0xprobabillity.HouseControl.scene-control"
+    static let kind = "io.github.kenny.HouseControl.scene-control"
 
     var body: some ControlWidgetConfiguration {
         AppIntentControlConfiguration(kind: Self.kind, intent: SceneControlConfiguration.self) { configuration in
@@ -207,7 +207,7 @@ struct OpenControlConfiguration: ControlConfigurationIntent {
 /// A button that opens the app: on the home in 3D (and says how it is), the editor or settings.
 @available(iOS 18.0, *)
 struct OpenAppControl: ControlWidget {
-    static let kind = "io.github.0xprobabillity.HouseControl.open-control"
+    static let kind = "io.github.kenny.HouseControl.open-control"
 
     struct Value {
         var screen: AppScreen
